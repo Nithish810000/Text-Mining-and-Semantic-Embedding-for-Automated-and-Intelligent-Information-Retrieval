@@ -1,0 +1,7 @@
+-r requirements.txt
+sentence-transformers>=5.0,<6
+docling>=2.50,<3
+
+# Enable the production adapters with:
+# EMBEDDING_BACKEND=sentence-transformers
+# EMBEDDING_MODEL=Qwen/Qwen3-Embedding-0.6B

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "ai-01",
+    "category": "Artificial Intelligence",
+    "document_title": "Machine Learning Regularization.pdf",
+    "document_text": "REGULARIZATION\n\nDropout, weight decay, early stopping, and data augmentation reduce overfitting in machine learning models by improving generalization.",
+    "query": "Which techniques reduce overfitting in machine learning models?"
+  },
+  {
+    "id": "security-01",
+    "category": "Cybersecurity",
+    "document_title": "Network Threat Detection.pdf",
+    "document_text": "INTRUSION DETECTION\n\nNetwork intrusion detection identifies malicious traffic using signatures, anomaly detection, and behavioral analysis.",
+    "query": "How can malicious network traffic be detected?"
+  },
+  {
+    "id": "data-01",
+    "category": "Data Science",
+    "document_title": "Feature Engineering Notes.md",
+    "document_text": "FEATURE ENGINEERING\n\nData scientists transform raw variables, encode categories, handle missing values, and select predictive features before model training.",
+    "query": "What steps are used for feature engineering in data science?"
+  },
+  {
+    "id": "cloud-01",
+    "category": "Cloud Computing",
+    "document_title": "Kubernetes Deployment Guide.pdf",
+    "document_text": "CONTAINER ORCHESTRATION\n\nKubernetes schedules containers across cloud nodes, manages service discovery, and scales application workloads.",
+    "query": "How does Kubernetes scale containers in cloud computing?"
+  },
+  {
+    "id": "software-01",
+    "category": "Software Engineering",
+    "document_title": "Software Testing Handbook.pdf",
+    "document_text": "UNIT TESTING\n\nSoftware unit tests isolate functions, verify expected behavior, and prevent regressions during development.",
+    "query": "Why are unit tests important in software engineering?"
+  },
+  {
+    "id": "database-01",
+    "category": "Databases",
+    "document_title": "Database Transactions.pdf",
+    "document_text": "TRANSACTION ISOLATION\n\nSerializable isolation prevents conflicting concurrent database transactions from producing an invalid state.",
+    "query": "Explain serializable isolation in database transactions."
+  },
+  {
+    "id": "iot-01",
+    "category": "Internet of Things",
+    "document_title": "IoT Messaging Protocols.pdf",
+    "document_text": "MQTT\n\nMQTT lets constrained IoT sensors publish telemetry through a lightweight broker using topics and subscriptions.",
+    "query": "How do IoT sensors publish telemetry with MQTT?"
+  },
+  {
+    "id": "health-01",
+    "category": "Healthcare",
+    "document_title": "Clinical Decision Support.pdf",
+    "document_text": "CLINICAL DIAGNOSIS\n\nClinical decision support combines patient symptoms, medical history, and diagnostic test results to assist treatment decisions.",
+    "query": "What information supports a clinical diagnosis in healthcare?"
+  },
+  {
+    "id": "finance-01",
+    "category": "Finance",
+    "document_title": "Portfolio Risk.pdf",
+    "document_text": "INVESTMENT RISK\n\nFinancial portfolio diversification distributes investment exposure across assets to reduce concentration risk.",
+    "query": "How does diversification reduce financial portfolio risk?"
+  },
+  {
+    "id": "legal-01",
+    "category": "Legal",
+    "document_title": "Contract Compliance.pdf",
+    "document_text": "CONTRACT REVIEW\n\nLegal contract review checks obligations, termination clauses, liability, regulatory compliance, and the rights of each party.",
+    "query": "What should be checked during legal contract review?"
+  },
+  {
+    "id": "education-01",
+    "category": "Education",
+    "document_title": "Curriculum Assessment.pdf",
+    "document_text": "LEARNING ASSESSMENT\n\nTeachers align classroom assessment with curriculum outcomes to measure student learning and improve instruction.",
+    "query": "How should student assessment align with an education curriculum?"
+  },
+  {
+    "id": "research-01",
+    "category": "Science & Research",
+    "document_title": "Research Methodology.pdf",
+    "document_text": "EXPERIMENTAL METHOD\n\nA research hypothesis is evaluated through controlled experiments, reproducible methodology, and analysis of observed results.",
+    "query": "How is a scientific research hypothesis evaluated?"
+  },
+  {
+    "id": "business-01",
+    "category": "Business",
+    "document_title": "Business Operations.pdf",
+    "document_text": "OPERATIONS STRATEGY\n\nBusiness operations coordinate suppliers, inventory, customer demand, sales, and delivery performance.",
+    "query": "What does a business operations strategy coordinate?"
+  },
+  {
+    "id": "politics-01",
+    "category": "Politics",
+    "document_title": "Parliamentary Elections.pdf",
+    "document_text": "ELECTIONS\n\nIn parliamentary politics, voters elect representatives and the majority party or coalition forms the government.",
+    "query": "How is a government formed after a parliamentary election?"
+  },
+  {
+    "id": "sports-01",
+    "category": "Sports",
+    "document_title": "Team Performance.pdf",
+    "document_text": "TEAM TRAINING\n\nA sports coach improves player performance through practice drills, match analysis, recovery, and tactical preparation.",
+    "query": "How does a sports coach improve team performance?"
+  }
+]

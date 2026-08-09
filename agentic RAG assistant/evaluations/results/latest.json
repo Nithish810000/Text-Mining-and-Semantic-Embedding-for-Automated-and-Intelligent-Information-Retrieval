@@ -1,0 +1,228 @@
+{
+  "dataset": "evaluations/datasets/questions.json",
+  "cases": 15,
+  "classification": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "retrieval": {
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_10": 1.0
+  },
+  "category_counts": {
+    "Artificial Intelligence": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    },
+    "Cybersecurity": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    },
+    "Data Science": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    },
+    "Cloud Computing": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    },
+    "Software Engineering": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    },
+    "Databases": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    },
+    "Internet of Things": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    },
+    "Healthcare": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    },
+    "Finance": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    },
+    "Legal": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    },
+    "Education": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    },
+    "Science & Research": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    },
+    "Business": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    },
+    "Politics": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    },
+    "Sports": {
+      "cases": 1,
+      "classification_correct": 1,
+      "retrieval_hit": 1
+    }
+  },
+  "results": [
+    {
+      "id": "ai-01",
+      "expected_category": "Artificial Intelligence",
+      "predicted_category": "Artificial Intelligence",
+      "classification_confidence": 0.654,
+      "route_strategy": "category-filtered",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    },
+    {
+      "id": "security-01",
+      "expected_category": "Cybersecurity",
+      "predicted_category": "Cybersecurity",
+      "classification_confidence": 0.484,
+      "route_strategy": "category-filtered",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    },
+    {
+      "id": "data-01",
+      "expected_category": "Data Science",
+      "predicted_category": "Data Science",
+      "classification_confidence": 0.797,
+      "route_strategy": "category-filtered",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    },
+    {
+      "id": "cloud-01",
+      "expected_category": "Cloud Computing",
+      "predicted_category": "Cloud Computing",
+      "classification_confidence": 0.653,
+      "route_strategy": "category-filtered",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    },
+    {
+      "id": "software-01",
+      "expected_category": "Software Engineering",
+      "predicted_category": "Software Engineering",
+      "classification_confidence": 0.384,
+      "route_strategy": "global",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    },
+    {
+      "id": "database-01",
+      "expected_category": "Databases",
+      "predicted_category": "Databases",
+      "classification_confidence": 0.456,
+      "route_strategy": "category-filtered",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    },
+    {
+      "id": "iot-01",
+      "expected_category": "Internet of Things",
+      "predicted_category": "Internet of Things",
+      "classification_confidence": 0.683,
+      "route_strategy": "category-filtered",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    },
+    {
+      "id": "health-01",
+      "expected_category": "Healthcare",
+      "predicted_category": "Healthcare",
+      "classification_confidence": 0.683,
+      "route_strategy": "category-filtered",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    },
+    {
+      "id": "finance-01",
+      "expected_category": "Finance",
+      "predicted_category": "Finance",
+      "classification_confidence": 0.683,
+      "route_strategy": "category-filtered",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    },
+    {
+      "id": "legal-01",
+      "expected_category": "Legal",
+      "predicted_category": "Legal",
+      "classification_confidence": 0.415,
+      "route_strategy": "global",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    },
+    {
+      "id": "education-01",
+      "expected_category": "Education",
+      "predicted_category": "Education",
+      "classification_confidence": 0.899,
+      "route_strategy": "category-filtered",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    },
+    {
+      "id": "research-01",
+      "expected_category": "Science & Research",
+      "predicted_category": "Science & Research",
+      "classification_confidence": 0.57,
+      "route_strategy": "category-filtered",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    },
+    {
+      "id": "business-01",
+      "expected_category": "Business",
+      "predicted_category": "Business",
+      "classification_confidence": 0.717,
+      "route_strategy": "category-filtered",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    },
+    {
+      "id": "politics-01",
+      "expected_category": "Politics",
+      "predicted_category": "Politics",
+      "classification_confidence": 0.602,
+      "route_strategy": "category-filtered",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    },
+    {
+      "id": "sports-01",
+      "expected_category": "Sports",
+      "predicted_category": "Sports",
+      "classification_confidence": 0.717,
+      "route_strategy": "category-filtered",
+      "relevant_rank": 1,
+      "hit_at_5": true
+    }
+  ],
+  "note": "Measured on the committed synthetic smoke-test corpus; replace with a manually labeled real-corpus benchmark for the report."
+}
