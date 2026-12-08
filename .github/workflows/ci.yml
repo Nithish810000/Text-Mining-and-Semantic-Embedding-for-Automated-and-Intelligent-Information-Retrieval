@@ -1,0 +1,41 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: agentic RAG assistant
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r backend/requirements.txt 'numpy<3'
+      - run: cd backend && python -m pytest -q
+      - run: python evaluations/run_evals.py
+      - run: python evaluations/benchmark_public.py --embedding hash
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offline-benchmark
+          path: agentic RAG assistant/evaluations/results/public_hash.*
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: agentic RAG assistant
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.25.0
+          package_json_file: agentic RAG assistant/package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm build
