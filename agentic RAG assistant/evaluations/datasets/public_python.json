@@ -1,0 +1,969 @@
+{
+  "scope": "Python API document retrieval; not cross-domain classification",
+  "source_version": "CPython v3.13.0",
+  "judgment_provenance": "AI-assisted query authoring against known modules; no independent annotator. Engineering comparison only.",
+  "documents": [
+    {
+      "id": "argparse",
+      "title": "Python 3.13 argparse",
+      "path": "public_docs/argparse.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/argparse.rst",
+      "sha256": "22eb1672835ccebdac1088f1a3ff6da60386a80ea2bf228586cec598bbca6f02",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "pathlib",
+      "title": "Python 3.13 pathlib",
+      "path": "public_docs/pathlib.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/pathlib.rst",
+      "sha256": "c1d6793810ecd9a20d75030ce5489cd94151a1b71063b3052e4ae529351eda4c",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "json",
+      "title": "Python 3.13 json",
+      "path": "public_docs/json.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/json.rst",
+      "sha256": "6533f6d5be67f903194ba4b92335d079552edb69c4c8fd45d6215de60358dd8e",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "csv",
+      "title": "Python 3.13 csv",
+      "path": "public_docs/csv.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/csv.rst",
+      "sha256": "855994acbf3d91832e7e9206ef1d37f5dbaa8e7a2a30237e737e58071098dd8b",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "sqlite3",
+      "title": "Python 3.13 sqlite3",
+      "path": "public_docs/sqlite3.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/sqlite3.rst",
+      "sha256": "47ad881a6484d4eb0dd1cc8231f68675edbfe4d31c65596221113c3bc1060520",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "logging",
+      "title": "Python 3.13 logging",
+      "path": "public_docs/logging.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/logging.rst",
+      "sha256": "98ddcad24e955f94b18c06a5970a8efa27a87f9caf8c84b61e87ae7b9256523a",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "datetime",
+      "title": "Python 3.13 datetime",
+      "path": "public_docs/datetime.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/datetime.rst",
+      "sha256": "103a22b937ed58f7014520da483b0910bbb735edded65a1926e17704b4e7fb4a",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "collections",
+      "title": "Python 3.13 collections",
+      "path": "public_docs/collections.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/collections.rst",
+      "sha256": "cce0d2738e494bd96d046392e5524a63f615405c7768cbc1bd1700bc178a454b",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "itertools",
+      "title": "Python 3.13 itertools",
+      "path": "public_docs/itertools.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/itertools.rst",
+      "sha256": "4daebb6755c23ae2a6791f508028836f2b5c2589287cc954c17dc498a9dc2eeb",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "functools",
+      "title": "Python 3.13 functools",
+      "path": "public_docs/functools.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/functools.rst",
+      "sha256": "a3f0dffd4973d3c0902107dbb67ead54af934a1d43ba5552e590c69f233f817a",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "re",
+      "title": "Python 3.13 re",
+      "path": "public_docs/re.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/re.rst",
+      "sha256": "b078d803d7c50ffde3013c3adf8eb59935cfa71b2a80e08db08f0dd81bfd31d1",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "statistics",
+      "title": "Python 3.13 statistics",
+      "path": "public_docs/statistics.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/statistics.rst",
+      "sha256": "97a7ce318597d6cb9a7f8bfc1f123cd70077249bef13e21e58e1334a72902bbb",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "math",
+      "title": "Python 3.13 math",
+      "path": "public_docs/math.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/math.rst",
+      "sha256": "4c58053ce718e9719cc5f20b062dcb068735ed526ccfaeb88843b891e129fb3b",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "random",
+      "title": "Python 3.13 random",
+      "path": "public_docs/random.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/random.rst",
+      "sha256": "0e4555270dce6c17843880236a1a52dc59348bb5ea03633c41e479b50ce96ce1",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "hashlib",
+      "title": "Python 3.13 hashlib",
+      "path": "public_docs/hashlib.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/hashlib.rst",
+      "sha256": "f0def26afca689ae4c4999687dd5f1d5f462ade87a131528529b75220bea2404",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "secrets",
+      "title": "Python 3.13 secrets",
+      "path": "public_docs/secrets.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/secrets.rst",
+      "sha256": "7ff635fec32608dd8de4b410d97fe94aae33e7b2cf6967349f4e835d413d6e77",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "tempfile",
+      "title": "Python 3.13 tempfile",
+      "path": "public_docs/tempfile.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/tempfile.rst",
+      "sha256": "487aeabf01be281fd1e2534b326c33cca4d9fab4db1c04d32e58439c9f6346bc",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "subprocess",
+      "title": "Python 3.13 subprocess",
+      "path": "public_docs/subprocess.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/subprocess.rst",
+      "sha256": "f0576b87ff819aefceaff21ccf80194fa31c5792d0e878eb7cd86bfa5b95b537",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "concurrent.futures",
+      "title": "Python 3.13 concurrent.futures",
+      "path": "public_docs/concurrent.futures.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/concurrent.futures.rst",
+      "sha256": "b7badfc7248121ef632865bcecec4ce344fdd79818adeb94a65f5859376512f8",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    },
+    {
+      "id": "unittest",
+      "title": "Python 3.13 unittest",
+      "path": "public_docs/unittest.rst",
+      "source_url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/unittest.rst",
+      "sha256": "c582c777f4605bf749cd3cddd21a24cdbeab592c8995135d0cc38b7c51f106bf",
+      "license": "PSF License v2; see PSF-LICENSE.txt"
+    }
+  ],
+  "queries": [
+    {
+      "id": "argparse-1",
+      "query": "How do I generate command line help?",
+      "relevant_documents": [
+        "argparse"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "argparse-2",
+      "query": "How do I mark a CLI argument as required?",
+      "relevant_documents": [
+        "argparse"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "argparse-3",
+      "query": "How can a flag accept only fixed choices?",
+      "relevant_documents": [
+        "argparse"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "argparse-4",
+      "query": "How do I support CLI subcommands?",
+      "relevant_documents": [
+        "argparse"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "argparse-5",
+      "query": "How do I parse arguments into a namespace?",
+      "relevant_documents": [
+        "argparse"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "pathlib-1",
+      "query": "How do I join filesystem path components with objects?",
+      "relevant_documents": [
+        "pathlib"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "pathlib-2",
+      "query": "How can I list directory contents using a path object?",
+      "relevant_documents": [
+        "pathlib"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "pathlib-3",
+      "query": "How do I recursively glob Python files?",
+      "relevant_documents": [
+        "pathlib"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "pathlib-4",
+      "query": "How do I read a file through a path object?",
+      "relevant_documents": [
+        "pathlib"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "pathlib-5",
+      "query": "How can I resolve an absolute path?",
+      "relevant_documents": [
+        "pathlib"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "json-1",
+      "query": "How do I serialize Python data as JSON?",
+      "relevant_documents": [
+        "json"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "json-2",
+      "query": "How do I decode a JSON string?",
+      "relevant_documents": [
+        "json"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "json-3",
+      "query": "How can I indent serialized JSON?",
+      "relevant_documents": [
+        "json"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "json-4",
+      "query": "How can I customize encoding for unsupported objects?",
+      "relevant_documents": [
+        "json"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "json-5",
+      "query": "Which exception reports invalid JSON?",
+      "relevant_documents": [
+        "json"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "csv-1",
+      "query": "How do I read CSV rows into dictionaries?",
+      "relevant_documents": [
+        "csv"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "csv-2",
+      "query": "How do I write a header row?",
+      "relevant_documents": [
+        "csv"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "csv-3",
+      "query": "How can I use a nonstandard CSV delimiter?",
+      "relevant_documents": [
+        "csv"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "csv-4",
+      "query": "How can I detect a CSV dialect?",
+      "relevant_documents": [
+        "csv"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "csv-5",
+      "query": "Why open CSV files with an empty newline argument?",
+      "relevant_documents": [
+        "csv"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "sqlite3-1",
+      "query": "How do I open a SQLite connection?",
+      "relevant_documents": [
+        "sqlite3"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "sqlite3-2",
+      "query": "How do I bind SQL values using placeholders?",
+      "relevant_documents": [
+        "sqlite3"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "sqlite3-3",
+      "query": "How do I commit and roll back transactions?",
+      "relevant_documents": [
+        "sqlite3"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "sqlite3-4",
+      "query": "How can database rows expose column names?",
+      "relevant_documents": [
+        "sqlite3"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "sqlite3-5",
+      "query": "How can I back up a SQLite database?",
+      "relevant_documents": [
+        "sqlite3"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "logging-1",
+      "query": "How do I emit an application warning?",
+      "relevant_documents": [
+        "logging"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "logging-2",
+      "query": "How can I send log records to a file?",
+      "relevant_documents": [
+        "logging"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "logging-3",
+      "query": "How do I set log severity levels?",
+      "relevant_documents": [
+        "logging"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "logging-4",
+      "query": "How do log handlers and formatters work?",
+      "relevant_documents": [
+        "logging"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "logging-5",
+      "query": "How do I include exception information in a log?",
+      "relevant_documents": [
+        "logging"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "datetime-1",
+      "query": "How do I parse a date string using a format?",
+      "relevant_documents": [
+        "datetime"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "datetime-2",
+      "query": "How can I subtract two dates?",
+      "relevant_documents": [
+        "datetime"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "datetime-3",
+      "query": "What are aware and naive time objects?",
+      "relevant_documents": [
+        "datetime"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "datetime-4",
+      "query": "How can I format a date in ISO 8601?",
+      "relevant_documents": [
+        "datetime"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "datetime-5",
+      "query": "How can I convert between timezones?",
+      "relevant_documents": [
+        "datetime"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "collections-1",
+      "query": "Which container efficiently appends and removes at both ends?",
+      "relevant_documents": [
+        "collections"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "collections-2",
+      "query": "How do I count occurrences of each item?",
+      "relevant_documents": [
+        "collections"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "collections-3",
+      "query": "How can a dictionary supply a default value?",
+      "relevant_documents": [
+        "collections"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "collections-4",
+      "query": "How can I create a tuple with named fields?",
+      "relevant_documents": [
+        "collections"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "collections-5",
+      "query": "How can I combine several mappings into a single view?",
+      "relevant_documents": [
+        "collections"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "itertools-1",
+      "query": "How can I generate combinations of elements?",
+      "relevant_documents": [
+        "itertools"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "itertools-2",
+      "query": "How can I flatten iterables lazily?",
+      "relevant_documents": [
+        "itertools"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "itertools-3",
+      "query": "How do I group consecutive items by a key?",
+      "relevant_documents": [
+        "itertools"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "itertools-4",
+      "query": "How do I make a Cartesian product?",
+      "relevant_documents": [
+        "itertools"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "itertools-5",
+      "query": "How can I slice an iterator without a list?",
+      "relevant_documents": [
+        "itertools"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "functools-1",
+      "query": "How do I memoize function results?",
+      "relevant_documents": [
+        "functools"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "functools-2",
+      "query": "How can I prefill arguments of a callable?",
+      "relevant_documents": [
+        "functools"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "functools-3",
+      "query": "How does a decorator preserve wrapped function metadata?",
+      "relevant_documents": [
+        "functools"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "functools-4",
+      "query": "How do I reduce an iterable with a binary function?",
+      "relevant_documents": [
+        "functools"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "functools-5",
+      "query": "How do I dispatch by the type of an argument?",
+      "relevant_documents": [
+        "functools"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "re-1",
+      "query": "How can I search for a regular expression in text?",
+      "relevant_documents": [
+        "re"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "re-2",
+      "query": "How can I replace pattern matches?",
+      "relevant_documents": [
+        "re"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "re-3",
+      "query": "How can I extract named capture groups?",
+      "relevant_documents": [
+        "re"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "re-4",
+      "query": "How can I compile a regular expression?",
+      "relevant_documents": [
+        "re"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "re-5",
+      "query": "How do I match a whole string rather than its prefix?",
+      "relevant_documents": [
+        "re"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "statistics-1",
+      "query": "How do I compute sample standard deviation?",
+      "relevant_documents": [
+        "statistics"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "statistics-2",
+      "query": "How do I calculate a median?",
+      "relevant_documents": [
+        "statistics"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "statistics-3",
+      "query": "How do I calculate an arithmetic mean?",
+      "relevant_documents": [
+        "statistics"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "statistics-4",
+      "query": "How can I compute correlation?",
+      "relevant_documents": [
+        "statistics"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "statistics-5",
+      "query": "How can I fit a simple linear regression with the standard library?",
+      "relevant_documents": [
+        "statistics"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "math-1",
+      "query": "How can I round upward to an integer?",
+      "relevant_documents": [
+        "math"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "math-2",
+      "query": "How do I find the greatest common divisor?",
+      "relevant_documents": [
+        "math"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "math-3",
+      "query": "How do I compare floats approximately?",
+      "relevant_documents": [
+        "math"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "math-4",
+      "query": "How do I sum floats accurately?",
+      "relevant_documents": [
+        "math"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "math-5",
+      "query": "How do I compute Euclidean distance?",
+      "relevant_documents": [
+        "math"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "random-1",
+      "query": "How can I choose a random sequence element?",
+      "relevant_documents": [
+        "random"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "random-2",
+      "query": "How do I shuffle a list in place?",
+      "relevant_documents": [
+        "random"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "random-3",
+      "query": "How do I sample without replacement?",
+      "relevant_documents": [
+        "random"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "random-4",
+      "query": "How do I seed a pseudorandom generator?",
+      "relevant_documents": [
+        "random"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "random-5",
+      "query": "How can I generate Gaussian random numbers?",
+      "relevant_documents": [
+        "random"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "hashlib-1",
+      "query": "How do I compute a SHA256 digest?",
+      "relevant_documents": [
+        "hashlib"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "hashlib-2",
+      "query": "How do I incrementally update a hash?",
+      "relevant_documents": [
+        "hashlib"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "hashlib-3",
+      "query": "How do I derive a password key with PBKDF2?",
+      "relevant_documents": [
+        "hashlib"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "hashlib-4",
+      "query": "How do I hash an entire file?",
+      "relevant_documents": [
+        "hashlib"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "hashlib-5",
+      "query": "How can I get a hexadecimal hash digest?",
+      "relevant_documents": [
+        "hashlib"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "secrets-1",
+      "query": "How do I generate a cryptographically secure URL safe token?",
+      "relevant_documents": [
+        "secrets"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "secrets-2",
+      "query": "How can I choose using cryptographic randomness?",
+      "relevant_documents": [
+        "secrets"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "secrets-3",
+      "query": "How do I compare secrets without timing leaks?",
+      "relevant_documents": [
+        "secrets"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "secrets-4",
+      "query": "How can I generate secure random bits?",
+      "relevant_documents": [
+        "secrets"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "secrets-5",
+      "query": "Which module should generate password reset tokens?",
+      "relevant_documents": [
+        "secrets"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "tempfile-1",
+      "query": "How do I create a temporary directory that cleans itself up?",
+      "relevant_documents": [
+        "tempfile"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "tempfile-2",
+      "query": "How do I securely create a named temporary file?",
+      "relevant_documents": [
+        "tempfile"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "tempfile-3",
+      "query": "How can a temporary file spill from memory to disk?",
+      "relevant_documents": [
+        "tempfile"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "tempfile-4",
+      "query": "How can I choose the directory for temporary storage?",
+      "relevant_documents": [
+        "tempfile"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "tempfile-5",
+      "query": "How do I control automatic temporary file deletion?",
+      "relevant_documents": [
+        "tempfile"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "subprocess-1",
+      "query": "How can I run a child process and wait?",
+      "relevant_documents": [
+        "subprocess"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "subprocess-2",
+      "query": "How do I capture external command output?",
+      "relevant_documents": [
+        "subprocess"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "subprocess-3",
+      "query": "How can I time out a child process?",
+      "relevant_documents": [
+        "subprocess"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "subprocess-4",
+      "query": "How do I raise an error for a nonzero exit code?",
+      "relevant_documents": [
+        "subprocess"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "subprocess-5",
+      "query": "What are the security risks of invoking a shell?",
+      "relevant_documents": [
+        "subprocess"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "concurrent.futures-1",
+      "query": "How do I submit work to a thread pool?",
+      "relevant_documents": [
+        "concurrent.futures"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "concurrent.futures-2",
+      "query": "How do I execute tasks in a process pool?",
+      "relevant_documents": [
+        "concurrent.futures"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "concurrent.futures-3",
+      "query": "How do I wait for futures as they finish?",
+      "relevant_documents": [
+        "concurrent.futures"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "concurrent.futures-4",
+      "query": "How can I cancel a future before it starts?",
+      "relevant_documents": [
+        "concurrent.futures"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "concurrent.futures-5",
+      "query": "How do I retrieve a worker exception?",
+      "relevant_documents": [
+        "concurrent.futures"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "unittest-1",
+      "query": "How can I discover test modules?",
+      "relevant_documents": [
+        "unittest"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "unittest-2",
+      "query": "How do I run setup before each test?",
+      "relevant_documents": [
+        "unittest"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "unittest-3",
+      "query": "How can I assert a function raises an exception?",
+      "relevant_documents": [
+        "unittest"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "unittest-4",
+      "query": "How do I skip a test conditionally?",
+      "relevant_documents": [
+        "unittest"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    },
+    {
+      "id": "unittest-5",
+      "query": "How do I run subtests with different inputs?",
+      "relevant_documents": [
+        "unittest"
+      ],
+      "judgment_status": "AI-authored provisional; not independently human-reviewed"
+    }
+  ]
+}
